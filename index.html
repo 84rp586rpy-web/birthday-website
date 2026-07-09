@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lola ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div id="background"></div>
+
+<!-- Loading -->
+
+<section id="loading">
+
+    <div class="loader">
+
+        <div class="heart">
+            ❤️
+        </div>
+
+        <h2>
+            Preparing your surprise...
+        </h2>
+
+        <div class="loadingBar">
+
+            <div class="progress"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Welcome -->
+
+<section id="welcome">
+
+    <div class="card">
+
+        <h1>
+            Hello, Lola ❤️
+        </h1>
+
+        <p>
+            Since it's your birthday...
+        </p>
+
+        <p>
+            I wanted to make something a little different.
+        </p>
+
+        <p class="small">
+            Open it whenever you want.
+        </p>
+
+        <h2>
+            Are you ready?
+        </h2>
+
+        <div class="buttons">
+
+            <button id="yesBtn">
+                💖 Yes
+            </button>
+
+            <button id="noBtn">
+                💗 No
+            </button>
+
+        </div>
+
+        <span id="niceTry">
+            Nice try 🤭
+        </span>
+
+    </div>
+
+
+
+    </div>
+
+</section><!-- Photo Gallery -->
+
+<section id="gallery">
+
+    <div class="gallery-card">
+
+        <div class="counter">
+            <span id="currentPhoto">1</span> / 4 ❤️
+        </div>
+
+        <img id="galleryImage" src="images/1.jpg" alt="Lola">
+
+        <p id="photoCaption">
+            ❤️
+        </p>
+
+        <div class="gallery-buttons">
+
+            <button id="prevPhoto">
+                ⬅ Previous
+            </button>
+
+            <button id="nextPhoto">
+                Next ➜
+            </button>
+
+        </div>
+
+        <button id="continueBtn">
+            Continue ❤️
+        </button>
+
+    </div>
+
+</section>
+
+<!-- Questions -->
+
+<section id="questions">
+
+    <div class="question-card">
+
+        <h4>Question ❤️</h4>
+
+        <h2>Choose one... ✨</h2>
+
+        <p>
+            what do you want to do on your birthday? 🎂
+            Don't worry... you can ask for hints 😌
+    
+        </p>
+
+        <div class="option-card" id="option1">
+
+            <h3>Option One</h3>
+
+            <button id="hintBtn1">
+                ✨ Show Hint
+            </button>
+
+            <p id="hint1"></p>
+
+        </div>
+
+        <div class="option-card" id="option2">
+   
+
+            <h3>Option Two</h3>
+
+            <button id="hintBtn2">
+                ✨ Show Hint
+            </button>
+
+            <p id="hint2"></p>
+
+        </div>
+<button id="continueQuestion" style="display:none;">
+    ❤️ Continue
+</button>
+    </div>
+</section>
+<section id="game" style="display: none;">
+
+    <div class="game-header">
+
+        <div class="timer-box">
+            ⏰ <span id="timer">45</span>s
+        </div>
+
+        <div class="title-box">
+            <h1>❤️ Catch The Hearts ❤️</h1>
+            <p>Move your mouse and catch the falling hearts!</p>
+
+            <h2 id="score">
+                ❤️ 0 / 15
+            </h2>
+        </div>
+
+    </div>
+
+    <div id="gameArea">
+<div id="giftBox">
+    🎁
+</div>
+
+<button id="startGame">
+    💕 Let's Play
+</button>
+    </div>
+
+    
+</section>
+
+
+
+<div id="winPopup">
+
+    <div class="popupBox">
+
+        <h1>🎉 You Did It!</h1>
+
+        <p>
+            You collected all my hearts ❤️
+        </p>
+
+        <button id="continueFinal">
+            ❤️ Continue
+        </button>
+
+    </div>
+    </div>
+    <div id="losePopup">
+
+    <div class="popupBox">
+
+        <h1>😅 Technically... you lost</h1>
+
+        <p>
+            But I make the rules here... <br>
+            And I say you still win ❤️
+        </p>
+
+        <button id="continueAnyway">
+            💕 Continue
+        </button>
+
+    </div>
+
+</div>
+
+</div>
+<section id="finalPage" style="display: none;">
+
+    <div class="letter">
+
+        <p class="letterTo">
+            To My Favorite Person ❤️
+        </p>
+
+        <h1 id="typingTitle"></h1>
+
+        <p id="typingText"></p>
+
+        <p id="signature"></p>
+
+    </div>
+
+</section>
+<script src="script.js"></script>
+</body>
+</html>
